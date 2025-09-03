@@ -1,0 +1,8 @@
+README.md
+setup.py
+newmlproject.egg-info/PKG-INFO
+newmlproject.egg-info/SOURCES.txt
+newmlproject.egg-info/dependency_links.txt
+newmlproject.egg-info/requires.txt
+newmlproject.egg-info/top_level.txt
+src/__init__.py
